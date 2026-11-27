@@ -1,0 +1,65 @@
+Transaction ID,Product Name,Category,Store Location,Quantity Sold,Unit Price,Transaction Date
+TX0001,Notebook Set,Stationery,Bengaluru,4,399.00,2025-03-01
+TX0002,Standing Desk,Furniture,Hyderabad,7,18999.00,2025-03-02
+TX0003,Smartphone,Electronics,Mumbai,1,24999.00,2025-03-03
+TX0004,Wireless Mouse,Accessories,Chennai,4,1299.00,2025-03-04
+TX0005,Coffee Maker,Home Appliances,Mumbai,7,5499.00,2025-03-05
+TX0006,Headphones,Electronics,Chennai,1,2499.00,2025-03-06
+TX0007,Monitor,Electronics,Delhi,4,16999.00,2025-03-07
+TX0008,Blender,Home Appliances,Bengaluru,7,3299.00,2025-03-08
+TX0009,Office Chair,Furniture,Hyderabad,1,8999.00,2025-03-09
+TX0010,Laptop,Electronics,Bengaluru,4,54999.00,2025-03-10
+TX0011,Notebook Set,Stationery,Hyderabad,7,399.00,2025-03-11
+TX0012,Standing Desk,Furniture,Mumbai,1,18999.00,2025-03-12
+TX0013,Smartphone,Electronics,Chennai,4,24999.00,2025-03-13
+TX0014,Wireless Mouse,Accessories,Delhi,7,1299.00,2025-03-14
+TX0015,Coffee Maker,Home Appliances,Chennai,1,5499.00,2025-03-15
+TX0016,Headphones,Electronics,Delhi,4,2499.00,2025-03-16
+TX0017,Monitor,Electronics,Bengaluru,7,16999.00,2025-03-17
+TX0018,Blender,Home Appliances,Hyderabad,1,3299.00,2025-03-18
+TX0019,Office Chair,Furniture,Mumbai,4,8999.00,2025-03-19
+TX0020,Laptop,Electronics,Hyderabad,7,54999.00,2025-03-20
+TX0021,Notebook Set,Stationery,Mumbai,1,399.00,2025-03-21
+TX0022,Standing Desk,Furniture,Chennai,4,18999.00,2025-03-22
+TX0023,Smartphone,Electronics,Delhi,7,24999.00,2025-03-23
+TX0024,Wireless Mouse,Accessories,Bengaluru,1,1299.00,2025-03-24
+TX0025,Coffee Maker,Home Appliances,Delhi,4,5499.00,2025-03-25
+TX0026,Headphones,Electronics,Bengaluru,7,2499.00,2025-03-26
+TX0027,Monitor,Electronics,Hyderabad,1,16999.00,2025-03-27
+TX0028,Blender,Home Appliances,Mumbai,4,3299.00,2025-03-28
+TX0029,Office Chair,Furniture,Chennai,7,8999.00,2025-03-01
+TX0030,Laptop,Electronics,Mumbai,1,54999.00,2025-03-02
+TX0031,Notebook Set,Stationery,Chennai,4,399.00,2025-03-03
+TX0032,Standing Desk,Furniture,Delhi,7,18999.00,2025-03-04
+TX0033,Smartphone,Electronics,Bengaluru,1,24999.00,2025-03-05
+TX0034,Wireless Mouse,Accessories,Hyderabad,4,1299.00,2025-03-06
+TX0035,Coffee Maker,Home Appliances,Bengaluru,7,5499.00,2025-03-07
+TX0036,Headphones,Electronics,Hyderabad,1,2499.00,2025-03-08
+TX0037,Monitor,Electronics,Mumbai,4,16999.00,2025-03-09
+TX0038,Blender,Home Appliances,Chennai,7,3299.00,2025-03-10
+TX0039,Office Chair,Furniture,Delhi,1,8999.00,2025-03-11
+TX0040,Laptop,Electronics,Chennai,4,54999.00,2025-03-12
+TX0041,Notebook Set,Stationery,Delhi,7,399.00,2025-03-13
+TX0042,Standing Desk,Furniture,Bengaluru,1,18999.00,2025-03-14
+TX0043,Smartphone,Electronics,Hyderabad,4,24999.00,2025-03-15
+TX0044,Wireless Mouse,Accessories,Mumbai,7,1299.00,2025-03-16
+TX0045,Coffee Maker,Home Appliances,Hyderabad,1,5499.00,2025-03-17
+TX0046,Headphones,Electronics,Mumbai,4,2499.00,2025-03-18
+TX0047,Monitor,Electronics,Chennai,7,16999.00,2025-03-19
+TX0048,Blender,Home Appliances,Delhi,1,3299.00,2025-03-20
+TX0049,Office Chair,Furniture,Bengaluru,4,8999.00,2025-03-21
+TX0050,Laptop,Electronics,Delhi,7,54999.00,2025-03-22
+TX0051,Notebook Set,Stationery,Bengaluru,1,399.00,2025-03-23
+TX0052,Standing Desk,Furniture,Hyderabad,4,18999.00,2025-03-24
+TX0053,Smartphone,Electronics,Mumbai,7,24999.00,2025-03-25
+TX0054,Wireless Mouse,Accessories,Chennai,1,1299.00,2025-03-26
+TX0055,Coffee Maker,Home Appliances,Mumbai,4,5499.00,2025-03-27
+TX0056,Headphones,Electronics,Chennai,7,2499.00,2025-03-28
+TX0057,Monitor,Electronics,Delhi,1,16999.00,2025-03-01
+TX0058,Blender,Home Appliances,Bengaluru,4,3299.00,2025-03-02
+TX0059,Office Chair,Furniture,Hyderabad,7,8999.00,2025-03-03
+TX0060,Laptop,Electronics,Bengaluru,1,54999.00,2025-03-04
+TX0061,,Electronics,Delhi,2,2999.00,2025-03-15
+TX0062,Wireless Mouse,Accessories,Mumbai,-3,1299.00,2025-03-16
+TX0063,Monitor,Electronics,Chennai,1,16999.00,2025-13-40
+TX0064,Notebook Set,Stationery,Hyderabad,4,0.00,2025-03-18
