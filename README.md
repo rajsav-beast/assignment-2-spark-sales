@@ -7,7 +7,7 @@
 
 The CSV contains sample retail transactions for several products and store locations. The PySpark program loads the file into a DataFrame, checks for missing or invalid values, and then calculates transaction totals, revenue by category and location, and the five products with the highest quantity sold. It also lists transactions above ₹10,000.
 
-The assignment allows us to create a CSV dataset. This project uses clearly labelled sample data because a public dataset with all the required fields (including store location and product category) was not available in a suitable format. Three rows contain deliberate data quality issues so the validation step has something to identify. The dataset is under 10 MB.
+The assignment allows us to create a CSV dataset. This project uses clearly labelled sample data because a public dataset with all the required fields (including store location and product category) was not available in a suitable format. Four rows contain deliberate data quality issues so the validation step has something to identify. The dataset is under 10 MB.
 
 ## Files
 
